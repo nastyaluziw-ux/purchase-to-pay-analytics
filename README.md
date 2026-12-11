@@ -55,10 +55,10 @@ Final KPI definitions will depend on data availability and validation.
 
 ## 7. Tools and Technologies
 
-- Python — data exploration, cleaning and validation.
-- PostgreSQL — data modeling and business analysis.
-- Power BI — KPI monitoring and dashboard development.
-- GitHub — project documentation.
+- Python - data exploration, cleaning and validation.
+- PostgreSQL - data modeling and business analysis.
+- Power BI - KPI monitoring and dashboard development.
+- GitHub-project documentation.
 
 ## 8. Project Roadmap
 
